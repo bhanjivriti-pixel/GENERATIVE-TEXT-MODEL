@@ -109,3 +109,7 @@ Text Generator Models are used in:
 The Text Generator Model is a simple AI-based application that generates information dynamically according to user input.
 
 It demonstrates the basic concepts of Artificial Intelligence and Natural Language Processing while providing an interactive and useful experience for users.
+
+#OUTPUT
+
+<img width="932" height="206" alt="Image" src="https://github.com/user-attachments/assets/1cf9d108-58f4-47fd-b142-c6311ced1de9" />
